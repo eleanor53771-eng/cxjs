@@ -1,0 +1,283 @@
+/* 導覽列 */
+.navbar {
+    text-align: center;
+    padding: 15px;
+    background-color: #eebfe1;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* ★★★ 導覽列的按鈕改成橢圓形 */
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: bold;
+
+    background-color: #e38bc7; /* 粉紅色按鈕 */
+    padding: 10px 22px;
+    border-radius: 50px; /* 做成橢圓形 */
+    margin: 0 10px;
+
+    display: inline-block;
+    transition: 0.25s;
+}
+
+.navbar a:hover {
+    background-color: #ffb4e3;
+    transform: scale(1.08);
+    text-decoration: none;
+}
+
+/* 背景設定 */
+body {
+    background: linear-gradient(to bottom, #59afce, hsl(209, 28%, 45%));
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* 主容器 */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    text-align: center;
+    padding: 25px;
+    letter-spacing: 3px;
+}
+
+/* Header */
+header, section, footer {
+    background-color: #fdfdeb;
+    border: 2px solid #ccc;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    background-color: #fbfbf2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+header h3 {
+    letter-spacing: -1px;
+    font-size: 1.5em;
+    text-align: center;
+    font-style: italic;
+    color: #000;
+}
+
+header .info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* 標題與段落 */
+h1, p {
+    color: #000;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+/* 統一背景格效果 */
+.about-background {
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    border-radius: 15px;
+    padding: 25px;
+    margin: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* 關於我自己 — 文字左右對齊 */
+.about-text-center {
+    text-align: justify;
+    text-align-last: center;
+    line-height: 1.8;
+    font-size: 17px;
+    padding: 25px 40px;
+}
+
+/* 技能條 */
+.skill-container {
+    width: 100%;
+    background-color: #ddd;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    height: 20px;
+}
+
+.skill {
+    height: 100%;
+    border-radius: 20px;
+}
+
+.skill.html { width: 82%; background-color: #f28789; }
+.skill.css { width: 80%; background-color: #6a90eb; }
+.skill.js { width: 87%; background-color: #f1e586; }
+.skill.python { width: 83%; background-color: #72d08a; }
+
+/* 經歷區域 */
+#experience-detail ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.experience-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.experience-photo-container {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.experience-photo {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.experience-text {
+    flex: 1;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    line-height: 1.7;
+}
+
+/* 滑鼠移到圖片放大 */
+.experience-photo:hover,
+.profile-photo:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* 系學活動 */
+.activity-list {
+    list-style: none;
+    padding: 0;
+}
+
+.activity-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.activity-photo-container {
+    width: 30%;
+    margin-right: 40px;
+}
+
+.activity-photo {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    height: 150px;
+}
+
+.activity-text {
+    flex: 1;
+    text-align: left;
+    line-height: 1.7;
+}
+
+/* 聯絡方式 */
+#contact {
+    background-color: #fffcd9;
+    padding: 20px;
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 20px;
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+}
+
+a {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+/* 小螢幕 */
+@media (max-width: 768px) {
+    .experience-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .experience-photo-container {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .experience-text {
+        justify-content: center;
+        padding-top: 10px;
+    }
+
+    .social-links {
+        gap: 30px;
+    }
+
+    .activity-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .activity-photo-container {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .activity-text {
+        text-align: center;
+    }
+}
